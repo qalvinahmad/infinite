@@ -4,7 +4,9 @@
 
 <p align="center">An offline-first Android music player for your local library: playlists, a waveform seekbar, an equalizer, and background playback, in 23 languages.</p>
 
-<p align="center"><img src="assets/promo.gif" width="720" alt="Infinite promo"></p>
+<p align="center"><img src="promo.gif" width="720" alt="Infinite promo"></p>
+
+<p align="center"><a href="assets/promo.mp4">Watch the video</a></p>
 
 > This is a public showcase. The source code is kept in a private repository; see [Source code](#source-code).
 
